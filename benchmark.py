@@ -7,6 +7,8 @@ import string
 from pattern_extractor import extract_generalized_patterns
 
 
+import utils.transport
+import utils.session
 def generate_test_keys(num_keys: int, max_depth: int = 5) -> list:
     """Generate realistic test keys for benchmarking."""
     prefixes = ['users', 'orders', 'products', 'api', 'logs', 'metrics', 'cache']
